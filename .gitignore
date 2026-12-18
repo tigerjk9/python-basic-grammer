@@ -1,0 +1,5 @@
+# 주피터가 자동으로 만드는 파일
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
+Thumbs.db
